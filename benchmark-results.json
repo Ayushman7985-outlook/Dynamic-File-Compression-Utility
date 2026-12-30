@@ -1,5 +1,5 @@
 {
-  "input": "C:\\Users\\Ayush\\OneDrive\\Documents\\EDC IIT DELHI PROJECTS\\DSA\\Dynamic File Compression Utility\\samples\\sample.txt",
+   "input": "samples/sample.txt",
   "mode": "balanced",
   "results": [
     {
