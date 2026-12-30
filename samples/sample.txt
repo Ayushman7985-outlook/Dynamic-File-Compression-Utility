@@ -1,0 +1,23 @@
+Dynamic File Compression Utility sample data
+This small, repetitive text sample is provided for repeatable local benchmarking.
+Compression is lossless: decompression reconstructs every original byte exactly.
+A streaming system reads chunks, updates a checksum, and writes compressed output incrementally.
+The same content is repeated below to make compression ratios observable on a small benchmark.
+
+Dynamic File Compression Utility sample data
+This small, repetitive text sample is provided for repeatable local benchmarking.
+Compression is lossless: decompression reconstructs every original byte exactly.
+A streaming system reads chunks, updates a checksum, and writes compressed output incrementally.
+The same content is repeated below to make compression ratios observable on a small benchmark.
+
+Dynamic File Compression Utility sample data
+This small, repetitive text sample is provided for repeatable local benchmarking.
+Compression is lossless: decompression reconstructs every original byte exactly.
+A streaming system reads chunks, updates a checksum, and writes compressed output incrementally.
+The same content is repeated below to make compression ratios observable on a small benchmark.
+
+Dynamic File Compression Utility sample data
+This small, repetitive text sample is provided for repeatable local benchmarking.
+Compression is lossless: decompression reconstructs every original byte exactly.
+A streaming system reads chunks, updates a checksum, and writes compressed output incrementally.
+The same content is repeated below to make compression ratios observable on a small benchmark.

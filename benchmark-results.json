@@ -1,0 +1,51 @@
+{
+  "input": "C:\\Users\\Ayush\\OneDrive\\Documents\\EDC IIT DELHI PROJECTS\\DSA\\Dynamic File Compression Utility\\samples\\sample.txt",
+  "mode": "balanced",
+  "results": [
+    {
+      "codec": "gzip",
+      "available": true,
+      "compressed_size": 303,
+      "compression_ratio": 0.1863468634686347,
+      "elapsed_seconds": 0.004180899995844811,
+      "throughput_mib_s": 0.37089488866457004,
+      "error": null
+    },
+    {
+      "codec": "bz2",
+      "available": true,
+      "compressed_size": 394,
+      "compression_ratio": 0.24231242312423124,
+      "elapsed_seconds": 0.004568299991660751,
+      "throughput_mib_s": 0.33944233988732275,
+      "error": null
+    },
+    {
+      "codec": "lzma",
+      "available": true,
+      "compressed_size": 352,
+      "compression_ratio": 0.21648216482164823,
+      "elapsed_seconds": 0.006541900002048351,
+      "throughput_mib_s": 0.237037319126099,
+      "error": null
+    },
+    {
+      "codec": "zstandard",
+      "available": true,
+      "compressed_size": 267,
+      "compression_ratio": 0.16420664206642066,
+      "elapsed_seconds": 0.004008299991255626,
+      "throughput_mib_s": 0.3868658637974858,
+      "error": null
+    },
+    {
+      "codec": "brotli",
+      "available": true,
+      "compressed_size": 238,
+      "compression_ratio": 0.14637146371463713,
+      "elapsed_seconds": 0.0050325000047450885,
+      "throughput_mib_s": 0.3081320292130052,
+      "error": null
+    }
+  ]
+}
